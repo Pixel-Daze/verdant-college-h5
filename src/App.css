@@ -1,0 +1,18 @@
+.app-wrap {
+  background-color: #fff;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 0;
+}
+
+.demo-img {
+  width: 335px;
+  height: auto;
+}
+
+.green-box {
+  width: 230px;
+  height: 230px;
+  display: inline-block;
+  background-color: #00ff00;
+}
